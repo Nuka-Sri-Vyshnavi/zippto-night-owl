@@ -7,7 +7,7 @@ st.set_page_config(page_title="Zippto Night Owl Dashboard", layout="wide")
 
 @st.cache_data
 def load_data():
-    return pd.read_csv("data/orders_dashboard.csv.gz")
+    return pd.read_csv("orders_dashboard.csv.gz")
 
 df = load_data()
 
